@@ -1,0 +1,49 @@
+/* التنسيقات السابقة مدمجة مع تعديل الأزرار */
+:root {
+    --primary: #1565C0;
+    --accent: #E91E63;
+    --success: #4CAF50;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #FFDEE9 0%, #B5FFFC 100%);
+    margin: 0; min-height: 100vh; display: flex; justify-content: center; align-items: center; direction: rtl;
+}
+
+.hidden { display: none !important; }
+
+.welcome-screen {
+    background: white; padding: 30px; border-radius: 30px; border: 8px solid #FFCA28; text-align: center;
+}
+
+.game-wrapper {
+    width: 95%; max-width: 600px; background: rgba(255, 255, 255, 0.9); border-radius: 25px; padding: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.lvl-btn { padding: 8px 15px; border-radius: 10px; border: none; background: #00BCD4; color: white; cursor: pointer; margin: 2px; }
+
+.clues-box { background: #FFF9C4; padding: 15px; border-radius: 15px; border: 2px dashed #FBC02D; margin-bottom: 20px; }
+
+.grid-area { display: flex; flex-direction: column; gap: 15px; align-items: center; }
+
+.word-row { display: flex; flex-direction: row; gap: 8px; align-items: center; }
+
+.cell {
+    width: 45px; height: 45px; font-size: 22px; text-align: center; border: 3px solid #64B5F6; border-radius: 10px; font-weight: bold;
+}
+
+.q-tag { background: #FF9800; color: white; padding: 5px 8px; border-radius: 8px; font-size: 0.8rem; margin-left: 5px; }
+
+/* تنسيق الأزرار السفلية */
+.footer-controls { margin-top: 25px; text-align: center; border-top: 2px solid #eee; padding-top: 15px; }
+
+.btn-check {
+    background: var(--accent); color: white; padding: 12px 25px; border-radius: 30px; border: none; font-size: 1.1rem; cursor: pointer; box-shadow: 0 5px #AD1457; font-weight: bold;
+}
+
+.btn-reset {
+    background: #78909C; color: white; padding: 12px 25px; border-radius: 30px; border: none; font-size: 1.1rem; cursor: pointer; margin-right: 10px; font-weight: bold;
+}
+
+#message { font-size: 1.3rem; margin-top: 15px; font-weight: bold; height: 30px; }

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض Tanken - بيلا اليابانية</title>
+    <link rel="stylesheet" href="ejs (2).css">
+</head>
+<body>
+
+    <div id="welcome-screen" class="welcome-screen">
+        <h1 class="school-title">🏫 المدرسة المصرية اليابانية ببيلا</h1>
+        <h2 class="exhibition-title">✨ معرض Tanken ✨</h2>
+        <div class="mascot">🌟</div>
+        <button class="btn-play" onclick="startGame()">🚀 هيا نلعب!</button>
+    </div>
+
+    <div id="game-container" class="game-wrapper hidden">
+        <div class="header">
+            <h1>🌈 بستان الكلمات الذكية 🌈</h1>
+            <div class="level-selector">
+                <button onclick="loadLevel(0)" class="lvl-btn">🐾 حيوانات</button>
+                <button onclick="loadLevel(1)" class="lvl-btn">🍎 فواكه</button>
+                <button onclick="loadLevel(2)" class="lvl-btn">🎨 ألوان</button>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="clues-box">
+                <h3 id="level-title">المرحلة</h3>
+                <div id="clues-list"></div>
+            </div>
+
+            <div id="crossword-grid" class="grid-area"></div>
+        </div>
+
+        <div class="footer-controls">
+            <button class="btn-check" onclick="finalCheck()">🌟 تحقق من الكل</button>
+            <button class="btn-reset" onclick="resetLevel()">🔄 إعادة المرحلة</button>
+            <p id="message"></p>
+        </div>
+    </div>
+
+    
+
+<audio id="win-sound" src="the-sound-of-applause-without-shouting.mp3"></audio>
+    <script src="ejs.js"></script>
+</body>
+</html>
